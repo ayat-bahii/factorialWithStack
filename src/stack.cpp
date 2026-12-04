@@ -4,19 +4,28 @@
 using namespace std;
 
 stack::stack(int size){
-    top=0;
+    top=-1;
     this->size=size;
     arr=new int[size];
 }
 
 void stack::push(int data){
+    if(top == size - 1){
+        cout << "Stack is Full\n";
+        return;
+    }
+
     top++;
-    arr[top]=data;
+    arr[top] = data;
 }
 
 int stack::pop(){
-    int val=arr[top];
-    arr[top]=0;
+    if(top == -1){
+        cout << "Stack is Empty\n";
+        return -1;
+    }
+
+    int val = arr[top];
     top--;
     return val;
 }
