@@ -20,6 +20,12 @@ int fact(int n){
 }
 
 int main(){
-    cout<<fact(5);
+    int n;
+    cin>>n;
+    while(n<0){
+        cout<<"Enter non-negative number:\n";
+        cin>>n;
+    }
+    cout<<fact(n);
     return 0;
 }
