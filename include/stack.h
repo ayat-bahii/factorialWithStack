@@ -9,7 +9,9 @@ class stack{
     stack(int size);
     void push(int data);
     int pop();
-
+    ~stack(){
+        delete [] arr;
+    }
 };
 
 #endif
